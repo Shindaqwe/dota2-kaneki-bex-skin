@@ -6,9 +6,9 @@
 *Модель, 4 анимированных кагуне, клубок многоножек в ульте, 315 красных эффектов скиллов и студийная японская озвучка.*
 
 [![Dota 2](https://img.shields.io/badge/Dota%202-Source%202-c23c2a?style=for-the-badge&logo=dota2&logoColor=white)](https://www.dota2.com/)
-[![Format](https://img.shields.io/badge/Format-.VPK%20(~22.8%20MB)-8b0000?style=for-the-badge)](https://github.com)
+[![Format](https://img.shields.io/badge/Format-.VPK%20(~22.8%20MB)-8b0000?style=for-the-badge)](https://github.com/Shindaqwe/dota2-kaneki-bex-skin/raw/main/build/kaneki_bex.vpk)
 [![Install](https://img.shields.io/badge/Install-Dota%202%20Mod%20Manager-222222?style=for-the-badge)](https://dota2modmanager.com/)
-[![Client Side](https://img.shields.io/badge/Type-Client--Side%20Skin-crimson?style=for-the-badge)](#)
+[![Telegram](https://img.shields.io/badge/Telegram-@shindaqwe-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/shindaqwe)
 
 ---
 
@@ -51,6 +51,13 @@
   <img src="docs/preview_portrait.jpg" width="46%" alt="3D HUD Portrait" />
   <img src="docs/preview_render.png" width="46%" alt="Kaneki 3D Render" />
 </p>
+
+---
+
+## 👤 Автор
+
+Модификацию создал **Shindaqwe**.  
+Обновления, новые моды и бэкстейджи — в Telegram-канале: **👉 [t.me/shindaqwe](https://t.me/shindaqwe)**
 
 ---
 
