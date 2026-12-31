@@ -1,0 +1,14 @@
+# Ignore heavy raw/extracted/temp assets — keep clean scripts, docs, README, and compiled VPK
+raw_dota_bex/
+source_models/
+source_sounds/
+MASK/
+mod_src/
+blender/*.blend
+blender/*.blend1
+*.fbx
+*.glb
+*.wav
+*.mp3
+__pycache__/
+*.pyc
